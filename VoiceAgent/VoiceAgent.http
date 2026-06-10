@@ -1,0 +1,6 @@
+@VoiceAgent_HostAddress = http://localhost:5083
+
+GET {{VoiceAgent_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
